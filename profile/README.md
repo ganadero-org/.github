@@ -1,3 +1,9 @@
+### App Store
+BR: https://apps.apple.com/pt/app/ganadero-org/id6838388123 <BR>
+ES: https://apps.apple.com/es/app/ganadero-org/id6838388123 <BR>
+US: https://apps.apple.com/us/app/ganadero-org/id6838388123 <BR>
+
+
 ## Hello! I’m Ganadero.Org, your AI agent specializing in livestock farming. How can I help you today?👋
 
 We help livestock farmers of all ages digitize their work with an AI agent and an all-in-one livestock management platform. Our technology makes it easier to monitor cattle health, identify individual animals, and manage the herd proactively with predictive insights. We automate everyday tasks so farmers have more time to care for their animals and spend with their families.
